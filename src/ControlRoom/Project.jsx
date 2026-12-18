@@ -56,23 +56,40 @@ export default function Project() {
       type: "Social Platform",
       projectLink: "https://trueconnect-mu.vercel.app/",
     },
+     {
+    title: "TENT-MENT — Building Materials E-Commerce",
+    status: "In Progress",
+    statusColor: "bg-blue-50 text-blue-700 border-blue-200",
+    description:
+      "An e-commerce and business-management platform designed for a building-materials supplier. It brings product catalogues, categories and inventory management together, with a customer-facing storefront and administrative tools for managing products and business operations.",
+    tech: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Tailwind CSS",
+      "Supabase",
+    ],
+    type: "E-Commerce Platform",
+    projectLink: "https://tent-ment.vercel.app/",
+  },
 
-    {
-      title: "TENT — Building Materials & Construction Supply",
-      status: "In Progress",
-      statusColor: "bg-blue-50 text-blue-700 border-blue-200",
+ {
+      title: "Student Hub Platform",
+      status: "Completed",
+      statusColor: "bg-green-50 text-green-700 border-green-200",
       description:
-        "An e-commerce storefront and business-management platform for TENT, a building-materials supplier. The storefront and admin tools cover product catalogues, categories, and inventory; Supabase integration, checkout, and broader business-management features are still in development.",
+        "A student-focused web application designed to bring academic resources, organization, and collaboration into one responsive platform. Built with reusable React components and a responsive interface for both desktop and mobile users.",
       tech: [
         "React",
-        "TypeScript",
-        "Vite",
         "Tailwind CSS",
-        "Supabase",
+        "State Management",
+        "Responsive UI",
+        "Component Architecture",
       ],
-      type: "E-Commerce & Business Platform",
-      projectLink: "#",
+      type: "EduTech Application",
+      projectLink: "https://studenthub-black.vercel.app/",
     },
+    
 
     {
       title: "Preshy Bare & Bloom — Online Storefront",
@@ -92,58 +109,10 @@ export default function Project() {
       projectLink: "https://bare-and-bloom-one.vercel.app/",
     },
 
-    {
-      title: "Student Hub Platform",
-      status: "Completed",
-      statusColor: "bg-green-50 text-green-700 border-green-200",
-      description:
-        "A student-focused web application designed to bring academic resources, organization, and collaboration into one responsive platform. Built with reusable React components and a responsive interface for both desktop and mobile users.",
-      tech: [
-        "React",
-        "Tailwind CSS",
-        "State Management",
-        "Responsive UI",
-        "Component Architecture",
-      ],
-      type: "EduTech Application",
-      projectLink: "https://studenthub-black.vercel.app/",
-    },
+   
 
-    {
-      title: "PrismView — Personal Finance Dashboard",
-      status: "Completed",
-      statusColor: "bg-green-50 text-green-700 border-green-200",
-      description:
-        "A personal finance dashboard designed to give users a clearer view of transactions, financial activity, budgets, and analytics. The application focuses on structured data presentation, reusable components, and a clean dashboard experience.",
-      tech: [
-        "React",
-        "Context API",
-        "Tailwind CSS",
-        "Charts",
-        "React Router",
-      ],
-      type: "FinTech Application",
-      projectLink: "https://prism-view.vercel.app",
-    },
 
-    {
-      title: "Personal Portfolio",
-      status: "Completed",
-      statusColor: "bg-green-50 text-green-700 border-green-200",
-      description:
-        "A personal developer portfolio built to showcase my projects, technical direction, experience, and approach to frontend engineering. Designed around clean typography, responsive layouts, subtle motion, and a focused user experience.",
-      tech: [
-        "React",
-        "Tailwind CSS",
-        "React Router",
-        "Responsive Design",
-        "UI Motion",
-      ],
-      type: "Personal Product",
-      projectLink: "/",
-      internal: true,
-    },
-
+   
     {
       title: "AI Forex Market Analysis Platform",
       status: "R&D",
