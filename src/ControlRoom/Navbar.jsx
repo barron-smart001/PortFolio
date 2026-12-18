@@ -19,7 +19,7 @@ function Navbar() {
     { path: '/Contact', label: 'Contact' },
   ];
 
-  const cvFileName = "Abasifreke_Smart_Monday_CV_Updated.pdf";
+  const cvFileName = "Abasifreke Smart Monday CV.pdf";
   const cvPath = `/${cvFileName}`;
 
   return (

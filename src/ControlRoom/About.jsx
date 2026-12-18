@@ -59,7 +59,7 @@ const About = () => {
               <strong className="font-semibold text-black">
                 Abasifreke Smart Monday
               </strong>
-              , a frontend developer based in Akwa Ibom, Nigeria. I build
+              , a frontend developer based in Nigeria. I build
               thoughtful web products that pair polished, responsive
               interfaces with useful functionality.
             </p>
