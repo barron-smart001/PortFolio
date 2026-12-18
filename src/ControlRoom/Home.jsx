@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import AntigravityBackground from "./AntigravityBackground";
+// import AntigravityBackground from "./AntigravityBackground";
 
 export default function Home() {
   return (
@@ -8,7 +8,7 @@ export default function Home() {
       {/* =========================================================
           ANTIGRAVITY PARTICLE BACKGROUND
       ========================================================== */}
-      <AntigravityBackground />
+      {/* <AntigravityBackground /> */}
       {/* =========================================================
           MAIN CONTENT
       ========================================================== */}
