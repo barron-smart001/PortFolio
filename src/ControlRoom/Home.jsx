@@ -26,7 +26,7 @@ export default function Home() {
               <span className="relative h-1.5 w-1.5 rounded-full bg-blue-600" />
             </span>
 
-            WEB DEVELOPER — Akwa Ibom, NG
+            WEB DEVELOPER — NG
           </div>
 
           {/* Heading */}
